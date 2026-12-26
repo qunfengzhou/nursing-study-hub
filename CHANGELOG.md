@@ -155,6 +155,17 @@
 
 **Validation:** 23 synthetic regression checks, browser import/export, full 25-question completion and reload/resume, desktop and 390px responsive layouts. Live Google account transfer and physical iOS behavior were not exercised.
 
+## V3.6.3 — Question Bank Cleanup
+
+- Removed 30 quiz questions that had no verified answer key, at the user's request: 10 Unit 1 items with no key at all and 20 Unit 1 Chapter 5–6 textbook items whose study key was not an official publisher key. Their IDs are listed in the code so older devices, backups, cloud snapshots or later imports cannot restore them.
+- Learning Progress now reports cards to review with the same rule as the Home counter (0 < Mastery < 5). It no longer counts unlearned cards as due.
+- Updated version labels, asset query versions and the offline shell cache identifier to V3.6.3.
+- Card data, card IDs, learning progress, retired card IDs, the Mastery and rating algorithms, and synchronization formats are unchanged.
+
+**Validation:** 24 regression checks pass, including a new check for load cleanup, Drive library merge and import. A copy of the user's 2026-12-26 backup was loaded in an isolated local browser: 156 questions remain, cards and progress are byte-identical, and every page loads without script errors. Live Drive sync and physical devices were not tested.
+
+---
+
 ## V3.6.2 — Version Alignment & Account Transfer Guide
 
 - Updated application version labels, asset query versions and the offline shell cache identifier to V3.6.2.
@@ -168,7 +179,7 @@
 
 ---
 
-**Current Version:** V3.6.2
+**Current Version:** V3.6.3
 
 **Validation note:** Recent deployments were verified against their committed files and tested in isolated browser scenarios. Simulated Drive tests do not establish successful restoration of the user's actual account or acceptance on every physical device.
 

@@ -1,6 +1,10 @@
 # Study Hub
 
-**Application version: V3.6.2.** See [CHANGELOG.md](CHANGELOG.md) for version history and [SYNC_V351.md](SYNC_V351.md) for the current upload, download, and recovery flow.
+**Application version: V3.6.3.** See [CHANGELOG.md](CHANGELOG.md) for version history and [SYNC_V351.md](SYNC_V351.md) for the current upload, download, and recovery flow.
+
+## V3.6.3 question bank cleanup
+
+Removed 30 quiz questions without a verified answer key and aligned the Learning Progress review count with the Home counter. Card data, progress and sync formats are unchanged.
 
 ## V3.6.2 documentation update
 
