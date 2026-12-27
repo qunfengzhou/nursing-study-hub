@@ -1,5 +1,5 @@
-const CACHE = 'nursing-study-hub-v3-6-3-question-cleanup';
-const SHELL=['./','./index.html','./manifest.webmanifest?v=3.6.3','./icon-192-v351.png','./icon-512-v351.png','./icon-v351.svg','./sync.js?v=3.6.3','./quiz-tools.js?v=3.6.3'];
+const CACHE = 'nursing-study-hub-v3-6-4-two-choice-swipe';
+const SHELL=['./','./index.html','./manifest.webmanifest?v=3.6.4','./icon-192-v351.png','./icon-512-v351.png','./icon-v351.svg','./sync.js?v=3.6.4','./quiz-tools.js?v=3.6.4'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)));
 });

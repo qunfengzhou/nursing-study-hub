@@ -1,6 +1,10 @@
 # Study Hub
 
-**Application version: V3.6.3.** See [CHANGELOG.md](CHANGELOG.md) for version history and [SYNC_V351.md](SYNC_V351.md) for the current upload, download, and recovery flow.
+**Application version: V3.6.4.** See [CHANGELOG.md](CHANGELOG.md) for version history and [SYNC_V351.md](SYNC_V351.md) for the current upload, download, and recovery flow.
+
+## V3.6.4 two-choice recall
+
+Flashcards and Daily Practice rate recall with ← Forgot and Remembered →. Swipe left or right after flipping, tap the buttons, or use the ← / → keys; all three share one animation and save once. Mastery and stored progress are unchanged.
 
 ## V3.6.3 question bank cleanup
 

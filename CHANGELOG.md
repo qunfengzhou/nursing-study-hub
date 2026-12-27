@@ -181,7 +181,21 @@
 
 ---
 
-**Current Version:** V3.6.3
+## V3.6.4 — Two-Choice Recall & Swipe Rating
+
+- Flashcards and Daily Practice now rate recall with two choices: **← Forgot** and **Remembered →**. Forgot uses the existing Hard formula and Remembered the existing Good formula, so stored ratings (`hard` / `good`), Mastery and the review schedule stay compatible. The third rating was removed from the interface and from both rating entry points.
+- After flipping, swipe left for Forgot or right for Remembered. The card tilts and shows a coloured FORGOT / REMEMBERED label while dragging, and snaps back if released before the threshold. Vertical page scrolling still works on touch screens.
+- The buttons and the ← / → keys run the same swipe animation and commit once through a shared path. Repeat taps, held keys and overlapping gestures are ignored while a swipe is in progress, and a rating is only saved if the same card is still showing when the animation ends.
+- ← / → no longer move between cards in Flashcards; Previous and Next remain as buttons. The keyboard hint is hidden on touch devices.
+- Flashcards gained Undo last rating, matching Daily Practice.
+- Rating without flipping is still refused with the existing message.
+- `ratingRecord`, `memoryDegree` and `dailyRate` are byte-identical to V3.5.4.
+
+**Validation:** 26 regression checks pass, including a new check for the two-choice mapping, flip requirement, stale-card and busy guards, undo and the absence of legacy buttons. A copy of the user's backup was tested in an isolated browser: keyboard, buttons, mouse drag, short-drag snap-back, touch-pointer swipe on a 390 px viewport, Daily Practice rating and both undo buttons behaved as intended with no script errors. Physical iPhone, iPad and trackpad gestures were not tested.
+
+---
+
+**Current Version:** V3.6.4
 
 **Validation note:** Recent deployments were verified against their committed files and tested in isolated browser scenarios. Simulated Drive tests do not establish successful restoration of the user's actual account or acceptance on every physical device.
 
