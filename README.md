@@ -4,7 +4,7 @@
 
 ## V3.6.3 question bank cleanup
 
-Removed 30 quiz questions without a verified answer key and aligned the Learning Progress review count with the Home counter. Card data, progress and sync formats are unchanged.
+Removed 30 quiz questions without a verified answer key, merged 32 Unit 1 duplicate-term card groups (46 cards retired, progress kept), aligned the Learning Progress review count with the Home counter, and added a storage-use line under Export & Backup. Progress and sync formats are unchanged.
 
 ## V3.6.2 documentation update
 

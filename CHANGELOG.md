@@ -171,11 +171,13 @@
 ## V3.6.3 — Question Bank Cleanup
 
 - Removed 30 quiz questions that had no verified answer key, at the user's request: 10 Unit 1 items with no key at all and 20 Unit 1 Chapter 5–6 textbook items whose study key was not an official publisher key. Their IDs are listed in the code so older devices, backups, cloud snapshots or later imports cannot restore them.
+- Merged Unit 1 duplicate-term cards, as approved by the user: for 32 terms that appeared in several chapters, the card with the most reviews (earliest chapter on a tie) stays active with its text and ID unchanged, and the other 46 cards join the retired card IDs. Their progress records are kept. alcohol, intermediate, dilution and penetration keep separate cards because their chapter meanings differ. Unit 1 goes from 474 to 428 cards. A later Unit 1 replacement that reuses one of the 46 IDs is blocked by the existing retired-ID check.
+- Library → Export & Backup shows approximate browser storage used on the current device, with a backup reminder at 80% or more.
 - Learning Progress now reports cards to review with the same rule as the Home counter (0 < Mastery < 5). It no longer counts unlearned cards as due.
 - Updated version labels, asset query versions and the offline shell cache identifier to V3.6.3.
-- Card data, card IDs, learning progress, retired card IDs, the Mastery and rating algorithms, and synchronization formats are unchanged.
+- Active card text and IDs, learning progress, the Mastery and rating algorithms, and synchronization formats are unchanged.
 
-**Validation:** 24 regression checks pass, including a new check for load cleanup, Drive library merge and import. A copy of the user's 2026-12-26 backup was loaded in an isolated local browser: 156 questions remain, cards and progress are byte-identical, and every page loads without script errors. Live Drive sync and physical devices were not tested.
+**Validation:** 25 regression checks pass, including new checks for question retirement, duplicate-card retirement through load cleanup, Drive library merge and import, the progress count and the storage meter. A copy of the user's 2026-12-26 backup was loaded in isolated desktop and 390 px mobile browsers: 904 cards and 156 questions remain, the remaining cards and all progress records are byte-identical, and every page loads without script errors or horizontal overflow. Live Drive sync and physical devices were not tested.
 
 ---
 
